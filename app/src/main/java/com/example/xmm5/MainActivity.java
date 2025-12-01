@@ -2,6 +2,7 @@ package com.example.xmm5;
 
 import static java.lang.Math.pow;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -22,6 +23,8 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
 
     private Button buttonMultiply;
     private Button buttonClean;
+
+    private Button buttonAbout;
     private TextView operation, result;
     private EditText number1, number2;
 
@@ -47,12 +50,20 @@ public class MainActivity extends AppCompatActivity implements View.OnClickListe
         number1 = findViewById(R.id.number1);
         number2 = findViewById(R.id.number2);
 
+        buttonAbout = findViewById(R.id.buttonAbout);
+
         buttonAdd.setOnClickListener(this);
         buttonSubtract.setOnClickListener(this);
         buttonDivide.setOnClickListener(this);
         buttonMultiply.setOnClickListener(this);
         buttonPow.setOnClickListener(this);
         buttonClean.setOnClickListener(this);
+    }
+
+    public void Click(View view) {
+        Intent intent = new Intent(MainActivity.this, MainActivity2.class);
+        startActivity(intent);
+        finish();
     }
 
     @Override

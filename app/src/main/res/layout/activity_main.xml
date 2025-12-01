@@ -5,18 +5,18 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/background_light"
+    android:background="@color/gradient_end"
     tools:context=".MainActivity">
 
     <LinearLayout
         android:id="@+id/linearLayout"
-        android:layout_width="345dp"
+        android:layout_width="350dp"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        android:layout_marginTop="100dp">
+        app:layout_constraintBottom_toTopOf="@+id/gridLayout" >
 
         <EditText
             android:id="@+id/number1"
@@ -24,9 +24,9 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:background="@drawable/edittext_rounded"
-            android:backgroundTint="#E8EAF6"
+            android:backgroundTint="@color/form_background"
             android:inputType="numberSigned"
-            android:textColor="@android:color/background_dark"
+            android:textColor="@color/primary_dark"
             android:textSize="30sp" />
 
         <TextView
@@ -36,7 +36,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:text=""
-            android:textColor="@android:color/background_dark"
+            android:textColor="@color/primary_dark"
             android:textSize="30sp" />
 
         <EditText
@@ -45,9 +45,8 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:background="@drawable/edittext_rounded"
-            android:backgroundTint="#E8EAF6"
             android:inputType="numberSigned"
-            android:textColor="@android:color/background_dark"
+            android:textColor="@color/primary_dark"
             android:textSize="30sp" />
 
         <TextView
@@ -57,7 +56,7 @@
             android:layout_weight="1"
             android:gravity="center"
             android:text="="
-            android:textColor="@android:color/background_dark"
+            android:textColor="@color/primary_dark"
             android:textSize="30sp" />
 
         <TextView
@@ -65,7 +64,8 @@
             android:layout_width="50dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:textColor="@android:color/background_dark"
+            android:background="@drawable/edittext_rounded"
+            android:textColor="@color/primary_dark"
             android:textSize="30sp" />
 
     </LinearLayout>
@@ -74,18 +74,18 @@
         android:id="@+id/gridLayout"
         android:layout_width="350dp"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp"
         app:columnCount="3"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/linearLayout"
+        app:layout_constraintBottom_toTopOf="@+id/buttonAbout"
         app:useDefaultMargins="true">
 
         <Button
             android:id="@+id/buttonAdd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="+"
             android:textSize="30sp"
             app:layout_gravity="fill_vertical"
@@ -95,7 +95,7 @@
             android:id="@+id/buttonSubtract"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="-"
             android:textSize="30sp" />
 
@@ -103,7 +103,7 @@
             android:id="@+id/buttonDivide"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="/"
             android:textSize="30sp"
             app:layout_gravity="fill_horizontal" />
@@ -112,7 +112,7 @@
             android:id="@+id/buttonPow"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="^"
             android:textSize="30sp" />
 
@@ -120,7 +120,7 @@
             android:id="@+id/buttonMultiply"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="*"
             android:textSize="30sp"
             app:layout_gravity="fill_horizontal" />
@@ -129,11 +129,26 @@
             android:id="@+id/buttonClean"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:backgroundTint="@color/material_dynamic_primary50"
+            android:backgroundTint="@color/button_color"
             android:text="C"
             android:textSize="30sp"
             app:layout_columnSpan="3"
             app:layout_gravity="fill_horizontal" />
+
     </androidx.gridlayout.widget.GridLayout>
+
+    <Button
+        android:id="@+id/buttonAbout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/button_color"
+        android:onClick="Click"
+        android:text="О разработчике"
+        android:textSize="18sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/gridLayout"/>
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>

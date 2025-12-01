@@ -1,5 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary_light">#98CCFD</color>
+    <color name="primary_dark">#1E3A5C</color>
+
+
+    <color name="gradient_start">#b4dcfc</color>
+    <color name="gradient_end">#74ace4</color>
+
+
+    <color name="button_color">#4687C5</color>
+    <color name="text">#FFFFFF</color>
+    <color name="form_background">#DDEFFE</color>
+
 </resources>
